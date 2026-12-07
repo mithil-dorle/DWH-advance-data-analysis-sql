@@ -24,6 +24,9 @@ This query will produce view in your database which can be accessed by:
 =========================================================================================
 */
 
+IF OBJECT_ID('gold.report_customers', 'V') IS NOT NULL
+    DROP VIEW gold.report_customers;
+GO
 
 CREATE VIEW gold.report_customers AS
 -- Base query with basic transformations.
